@@ -2,7 +2,7 @@
 -r requirements.txt
 
 # Code formatting and linting
-ruff==0.17.7
+ruff==0.17.8
 black==26.12.0
 isort==9.0.2
 
