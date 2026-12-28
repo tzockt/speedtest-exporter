@@ -1,5 +1,5 @@
 # Use specific Python version with security updates
-FROM python:3.13-alpine3.21
+FROM python:3.13-alpine3.25
 
 # Build arguments
 ARG VERSION=dev
@@ -31,7 +31,7 @@ WORKDIR /app
 COPY src/requirements.txt ./
 
 # Install Python dependencies
-RUN pip install --no-cache-dir --upgrade pip==24.3.1 && \
+RUN pip install --no-cache-dir --upgrade pip==26.3.1 && \
     pip install --no-cache-dir -r requirements.txt
 
 # Install Speedtest CLI
