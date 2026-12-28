@@ -17,8 +17,9 @@ ARG SPEEDTEST_VERSION=1.3.0
 RUN addgroup -g 1000 speedtest && \
     adduser -D -u 1000 -G speedtest speedtest
 
-# Install system dependencies
-RUN apk add --no-cache \
+# Install system dependencies (upgrade pulls Alpine security fixes not yet in the base image)
+RUN apk upgrade --no-cache && \
+    apk add --no-cache \
     ca-certificates \
     wget \
     curl \
