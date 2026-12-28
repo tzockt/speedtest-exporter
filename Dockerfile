@@ -11,7 +11,7 @@ LABEL maintainer="tzockt" \
       org.opencontainers.image.source="https://github.com/tzockt/speedtest-exporter"
 
 # Speedtest CLI version
-ARG SPEEDTEST_VERSION=1.2.0
+ARG SPEEDTEST_VERSION=1.3.0
 
 # Security: Create non-root user early
 RUN addgroup -g 1000 speedtest && \
