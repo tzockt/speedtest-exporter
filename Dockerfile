@@ -20,6 +20,8 @@ RUN addgroup -g 1000 speedtest && \
 # Install system dependencies (upgrade pulls Alpine security fixes not yet in the base image)
 RUN apk upgrade --no-cache && \
     apk add --no-cache \
+    'musl>=1.2.6-r9' \
+    'musl-utils>=1.2.6-r9' \
     ca-certificates \
     wget \
     curl \
