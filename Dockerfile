@@ -22,6 +22,7 @@ RUN apk upgrade --no-cache && \
     apk add --no-cache \
     'musl>=1.2.6-r9' \
     'musl-utils>=1.2.6-r9' \
+    'sqlite-libs>=3.54.1-r2' \
     ca-certificates \
     wget \
     curl \
