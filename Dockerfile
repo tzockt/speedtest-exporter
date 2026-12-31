@@ -1,5 +1,5 @@
 # Use specific Python version with security updates
-FROM python:3.13-alpine3.25
+FROM python:3.15-alpine3.25
 
 # Build arguments
 ARG VERSION=dev
